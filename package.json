@@ -51,6 +51,7 @@
     "web": "expo start --web",
     "lint": "expo lint",
     "typecheck": "tsc --noEmit",
+    "test": "node --test ./tests/unit/*.test.mjs",
     "new-app": "node ./scripts/new-app.mjs",
     "configure-release": "node ./scripts/configure-release.mjs"
   },
