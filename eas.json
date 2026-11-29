@@ -16,6 +16,12 @@
     }
   },
   "submit": {
-    "production": {}
+    "production": {
+      "ios": {
+        "appleId": "kidkis574@gmail.com",
+        "ascAppId": "6840505252",
+        "appleTeamId": "QHPK3H8WGG"
+      }
+    }
   }
 }
