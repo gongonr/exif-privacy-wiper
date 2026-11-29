@@ -10,7 +10,7 @@
 このフォルダはすでに Git 初期化済みです。GitHub で新しい空リポジトリ（例: `exif-privacy-wiper`）を作成し、プッシュしてください。
 
 ```powershell
-cd C:\Users\ryuya\.gemini\antigravity\scratch\exif-privacy-wiper
+cd C:\dev\solo-apps\exif-privacy-wiper
 git remote add origin https://github.com/<あなたのユーザー名>/exif-privacy-wiper.git
 git push -u origin main
 ```
@@ -49,8 +49,8 @@ git push -u origin main
 
 ```powershell
 npm.cmd run configure-release -- `
-  --email your-support@gmail.com `
-  --privacy https://<あなたのユーザー名>.github.io/exif-privacy-wiper/privacy.html `
+  --email ryuya.dev.apps@gmail.com `
+  --privacy https://gongonr.github.io/exif-privacy-wiper/privacy.html `
   --rc-ios appl_xxxxxxxxxxxxxxxxxxxx
 ```
 
