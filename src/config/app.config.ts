@@ -68,7 +68,7 @@ export const AppConfig = {
 
   legal: {
     termsOfUseUrl: 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/',
-    privacyPolicyUrl: 'https://example.com/pureshot-privacy',
+    privacyPolicyUrl: 'https://gongonr.github.io/exif-privacy-wiper/privacy.html',
     supportEmail: 'support@example.com',
   },
 } as const;
